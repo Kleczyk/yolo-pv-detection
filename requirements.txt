@@ -1,0 +1,38 @@
+# YOLO PV Detection - Wymagane pakiety
+# Instalacja: pip install -r requirements.txt
+
+# Ultralytics YOLO (główna biblioteka)
+ultralytics>=8.0.0
+
+# PyTorch (zostanie zainstalowany automatycznie z ultralytics)
+# torch>=1.8.0
+# torchvision>=0.9.0
+
+# Przetwarzanie obrazów
+opencv-python>=4.6.0
+Pillow>=9.0.0
+
+# Narzędzia
+numpy>=1.23.0
+matplotlib>=3.5.0
+pandas>=1.4.0
+seaborn>=0.12.0
+tqdm>=4.64.0
+
+# Roboflow - pobieranie datasetów
+roboflow>=1.0.0
+
+# Opcjonalnie - do adnotacji
+# labelImg  # pip install labelImg
+
+# Opcjonalnie - eksport do TensorRT
+# tensorrt
+
+# Opcjonalnie - eksport do ONNX
+onnx>=1.12.0
+onnxruntime>=1.12.0
+
+# Opcjonalnie - monitorowanie treningu
+# wandb
+# tensorboard
+
