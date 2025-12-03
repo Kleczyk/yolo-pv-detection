@@ -1,0 +1,17 @@
+# Dataset do klasyfikacji zanieczyszczeń paneli PV
+# YOLO Classification format
+
+path: /home/kleczyk/repos/test/yolo_pv_detection/dataset_contamination
+train: train
+val: val
+test: test
+
+# Klasy
+names:
+  0: czyste
+  1: naturalne
+  2: odchody
+  3: piasek
+  4: popiol
+
+nc: 5

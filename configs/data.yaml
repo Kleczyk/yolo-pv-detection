@@ -1,0 +1,24 @@
+# Konfiguracja datasetu do detekcji paneli PV (fotowoltaicznych)
+# Ultralytics YOLO format
+
+# Ścieżki do danych (względne do tego pliku lub absolutne)
+path: ../dataset  # ścieżka główna do datasetu
+train: images/train  # ścieżka do zdjęć treningowych (względem path)
+val: images/val      # ścieżka do zdjęć walidacyjnych (względem path)
+test: images/test    # ścieżka do zdjęć testowych (względem path)
+
+# Klasy obiektów do detekcji
+# Możesz dodać więcej klas w zależności od potrzeb
+names:
+  0: pv_panel           # panel fotowoltaiczny
+  1: pv_panel_damaged   # uszkodzony panel (opcjonalnie)
+  2: pv_array           # cała instalacja PV (opcjonalnie)
+
+# Liczba klas
+nc: 3
+
+# Opcjonalne informacje
+# download: ''  # URL do pobrania datasetu (jeśli dostępny online)
+
+
+

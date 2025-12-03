@@ -1,0 +1,13 @@
+# Dataset do detekcji uszkodzeń/hotspots paneli PV
+# YOLO Detection format
+
+path: /home/kleczyk/repos/test/yolo_pv_detection/dataset_defects
+train: images/train
+val: images/val
+test: images/test
+
+# Klasy
+names:
+  0: hotspot  # uszkodzenie/hotspot na panelu PV
+
+nc: 1
