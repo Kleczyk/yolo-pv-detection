@@ -1,0 +1,19 @@
+[project]
+name = "yolo-pv-detection"
+version = "0.1.0"
+description = "YOLO models for PV panel detection: contamination classification and defects/hotspots detection"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=4.12.0.88",
+    "pillow>=12.0.0",
+    "roboflow>=1.2.11",
+    "ultralytics>=8.3.234",
+]
+
+[project.scripts]
+train-contamination = "scripts.train_contamination:main"
+train-defects = "scripts.train_defects:main"
+
+[tool.uv]
+dev-dependencies = []

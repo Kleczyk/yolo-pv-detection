@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# ============================================
+# DANE - NIE COMMITOWAĆ (zsynchronizuj przez SSH)
+# ============================================
+
+# Datasety - zdjęcia i etykiety
+dataset_contamination/
+dataset_defects/
+dataset/images/
+dataset/labels/
+
+# Oryginalne dane (rozpakowane)
+data_zip/
+
+# Wyniki treningu (modele, logi)
+runs/
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+# Cache YOLO
+*.cache
+
+# ============================================
+# Inne
+# ============================================
+
+# Logi
+*.log
+wandb/
+mlruns/
+
+# Pliki tymczasowe
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
